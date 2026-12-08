@@ -19,7 +19,7 @@ most of those who are already pay digitally [2, p. 167].
 ## Editions
 
 - Current edition (FY26 data): the default page. It includes a "Progress from FY25 to FY26" table with a verdict for each indicator.
-- FY25 edition (first published March 2026): open the page with `?edition=fy25`. Data: `data/sbp-fy25-edition.json`, using the revised FY25 columns of the SBP's FY26 review.
+- FY25 edition: open the page with `?edition=fy25`. Data: `data/sbp-fy25-edition.json`, using the revised FY25 columns of the SBP's FY26 review.
 
 ## What it shows
 

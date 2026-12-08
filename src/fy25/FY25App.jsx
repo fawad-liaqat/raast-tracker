@@ -317,7 +317,7 @@ function FY25App() {
       <div className="dashboard">
         <TopBar />
         <div style={{ background: 'var(--blue-faint)', border: '1px solid var(--blue-primary)', borderRadius: '6px', padding: '10px 14px', fontSize: '13px', marginBottom: '16px' }}>
-          FY25 edition, first published March 2026. <a href="./">See the current edition with FY26 data and the progress from FY25 to FY26.</a>
+          FY25 edition. <a href="./">See the current edition with FY26 data and the progress from FY25 to FY26.</a>
         </div>
         <header className="dashboard-header">
           <h1>Raast Adoption Gap Tracker: FY25 Edition</h1>
