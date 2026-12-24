@@ -57,8 +57,8 @@ function ProgressView() {
         </tbody>
       </table>
       <div style={{ fontSize: '11px', color: 'var(--gray-annotation)', marginTop: '6px' }}>
-        FY26 figures are provisional; FY25 figures are the revised values in the same report. Changes, shares and the cash
-        withdrawal rate are my calculations from the cited tables. The Karandaaz row compares two survey rounds, not fiscal years.
+        FY26 figures are provisional; FY25 figures are SBP's revised values in the same report. Changes, shares and the cash
+        withdrawal rate are calculated from the cited tables. The Karandaaz row compares two survey rounds, not fiscal years.
       </div>
       <div className="insight-box">
         <span className="insight-label analysis">Plain reading</span>

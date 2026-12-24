@@ -91,7 +91,7 @@ function ComparativeAnalysis() {
       </div>
 
       <h3 style={{ fontSize: '16px', fontWeight: '600', marginTop: '28px', marginBottom: '12px' }}>
-        Barrier comparison (my reading of the sources above)
+        Barrier comparison
       </h3>
       <table className="data-table">
         <thead>
@@ -123,7 +123,7 @@ function ComparativeAnalysis() {
           </tr>
           <tr>
             <td>Basic phone channel</td>
-            <td>IVR banking exists (46.1M users) <Src id="R1" p="9" />; no Raast basic phone channel found</td>
+            <td>IVR banking exists (46.1M users) <Src id="R1" p="9" />; no Raast basic phone channel in the public record</td>
             <td style={{ color: 'var(--green)' }}>UPI123Pay</td>
             <td style={{ color: 'var(--green)' }}>Basic phone mobile money</td>
           </tr>
@@ -135,8 +135,7 @@ function ComparativeAnalysis() {
         <p>
           India shows that accounts alone do not create use. Pakistan shows the opposite problem: those who are
           in already use digital payments, but most adults are not in. The lessons that travel to Pakistan are the
-          ones about reaching people without an account or a smartphone. I would welcome other readings of this
-          data.
+          ones about reaching people without an account or a smartphone.
         </p>
       </div>
     </section>

@@ -17,7 +17,7 @@ function MethodologyNote({ metadata }) {
         <p style={{ marginBottom: "16px" }}>
           Each figure on this page carries a marker such as [1, p. 31]. The number points to the list below and
           the page is the printed page of that document. Primary means the issuing body's own document or data;
-          Secondary means reporting or analysis about it. Figures I worked out myself are labelled "my calculation" next to their inputs.
+          Secondary means reporting or analysis about it. Derived figures are marked as calculated, next to their inputs.
         </p>
 
         <h3 id="sources">Sources</h3>
@@ -58,11 +58,11 @@ function MethodologyNote({ metadata }) {
 
         <h3 style={{ marginTop: "24px" }}>Known Limitations</h3>
         <ul>
-          <li>FY26 figures are provisional and may be revised in the FY27 review.</li>
+          <li>FY26 figures are provisional.</li>
           <li>SBP does not publish active Raast users, so the index averages over all registered IDs.</li>
           <li>No district level Raast data is published.</li>
           <li>User categories (mobile banking, branchless banking apps, e-wallets) overlap.</li>
-          <li>POS device counts now include Soft POS, which breaks comparison with FY24 and earlier.</li>
+          <li>POS device counts include Soft POS, which breaks comparison with FY24 and earlier.</li>
           <li>Years differ across countries: FY26 for Pakistan, April to March for India and Kenya, a 2024 survey for Findex.</li>
           <li>Karandaaz survey figures come from the K-FIS 2024 narrative report. Its inclusion definition (registered users) differs from Findex, so the two are not directly comparable.</li>
         </ul>
@@ -76,7 +76,7 @@ function MethodologyNote({ metadata }) {
         </ul>
 
         <p style={{ marginTop: "16px", fontSize: "11px", color: "var(--gray-annotation)" }}>
-          Data version: {metadata.version} | Last updated: November 2026
+          Data edition: FY26 | November 2026
         </p>
       </div>
     </section>

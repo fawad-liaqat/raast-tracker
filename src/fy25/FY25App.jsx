@@ -51,7 +51,7 @@ function GrowthBlock() {
           1,266.0 million were person to person payments. Value grew from PKR 3.1 trillion to 11.6 trillion to 29.6
           trillion <Src id="R1" p="31" />. Total retail transactions reached 9.1 billion worth PKR 612 trillion in FY25,
           up 38% by number <Src id="R1" p="9" /> <Src id="R1" p="12" />. Mobile phone channels carried about 6.2 billion,
-          after growing 52% in FY25 (my calculation from the FY26 total of 11.1 billion and its 79% growth) <Src id="R1" p="7" />.
+          after growing 52% in FY25 (calculated from the FY26 total of 11.1 billion and its 79% growth) <Src id="R1" p="7" />.
         </p>
       </div>
       <div className="insight-box warning">
@@ -59,7 +59,7 @@ function GrowthBlock() {
         <p>
           The 88% digital share is <strong>by number of transactions, not value</strong>. By value, the digital share was
           29% in FY25 <Src id="R1" p="7" />. About PKR 432.9 trillion of PKR 611.6 trillion still moved over the counter at
-          branches and agents (my calculation) <Src id="R1" p="9" />. Small, frequent payments went digital first.
+          branches and agents <Src id="R1" p="9" />. Small, frequent payments went digital first.
         </p>
       </div>
     </section>
@@ -133,8 +133,8 @@ function CashBlock() {
           </ResponsiveContainer>
         </div>
         <p style={{ fontSize: '13px', color: 'var(--gray-annotation)', marginTop: '12px' }}>
-          FY22 to FY25: 96.9%, 97.2%, 97.5%, 97.6% (my calculation, cash withdrawals divided by all ATM transactions) <Src id="R1" p="26" />.
-          {' '}{a.total_atms_fy25.toLocaleString()} ATMs, about {a.daily_avg_per_atm_fy25} transactions per ATM per day (my calculation) <Src id="R1" p="24" /> <Src id="R1" p="26" />.
+          FY22 to FY25: 96.9%, 97.2%, 97.5%, 97.6% (calculated as cash withdrawals divided by all ATM transactions) <Src id="R1" p="26" />.
+          {' '}{a.total_atms_fy25.toLocaleString()} ATMs, about {a.daily_avg_per_atm_fy25} transactions per ATM per day, calculated from <Src id="R1" p="24" /> <Src id="R1" p="26" />.
         </p>
       </div>
       <div className="insight-box warning">
@@ -162,7 +162,7 @@ function IndexBlock() {
   return (
     <section className="block">
       <div className="block-header">
-        <div className="block-label">Block D: Adoption Gap Index (my calculation)</div>
+        <div className="block-label">Block D: Adoption Gap Index</div>
         <h2>Measuring the Distance Between Infrastructure and Behavior</h2>
       </div>
       <div className="metric-card">
@@ -170,7 +170,7 @@ function IndexBlock() {
         <div className="big-number" style={{ color: 'var(--blue-primary)' }}>{g.computed_value}</div>
         <p style={{ fontSize: '13px', color: 'var(--gray-annotation)', marginTop: '12px' }}>
           {g.numerator_millions.toLocaleString()} million P2P payments <Src id="R1" p="31" /> divided by {g.denominator_millions} million
-          mobile banking users <Src id="R1" p="24" />, about one a week. Mobile banking users are taken as the main Raast enabled
+          mobile banking users <Src id="R1" p="24" />, about one a week. Calculated from SBP figures; SBP does not publish this index. Mobile banking users are taken as the main Raast enabled
           base; categories overlap, and SBP does not report active users.
         </p>
       </div>
@@ -182,7 +182,7 @@ function IndexBlock() {
           <tr><td>EMI e-wallet users</td><td>{u.ewallet_users_m.fy24}</td><td>{u.ewallet_users_m.fy25}</td><td>{growth(u.ewallet_users_m)}</td></tr>
         </tbody>
       </table>
-      <div style={{ fontSize: '11px', color: 'var(--gray-annotation)', marginTop: '6px' }}>Source: SBP Table A-1 <Src id="R1" p="24" />. Growth is my calculation.</div>
+      <div style={{ fontSize: '11px', color: 'var(--gray-annotation)', marginTop: '6px' }}>Source: SBP Table A-1 <Src id="R1" p="24" />. Growth is calculated from the two columns.</div>
     </section>
   )
 }
@@ -249,7 +249,7 @@ function ComparativeBlock() {
         <thead><tr><th>Indicator</th><th>Pakistan</th><th>India</th><th>Kenya</th></tr></thead>
         <tbody>
           <tr><td>Primary system</td><td>Raast (first phase January 2021) <Src id="R10" /></td><td>UPI</td><td>M-Pesa</td></tr>
-          <tr><td>Annual transactions</td><td><strong>1.28B</strong> (FY25) <Src id="R1" p="31" /></td><td><strong>185.9B</strong> (FY 2024-25) <Src id="R5" /></td><td><strong>about 37B</strong> (year to March 2025; my calculation from 46.4B in FY26 and 25.1% growth) <Src id="R9" /></td></tr>
+          <tr><td>Annual transactions</td><td><strong>1.28B</strong> (FY25) <Src id="R1" p="31" /></td><td><strong>185.9B</strong> (FY 2024-25) <Src id="R5" /></td><td><strong>about 37B</strong> (year to March 2025; calculated from 46.4B in FY26 and 25.1% growth) <Src id="R9" /></td></tr>
           <tr><td>Adults with an account (Findex 2025, survey year 2024)</td><td>27%</td><td>89%</td><td>90%</td></tr>
         </tbody>
       </table>
@@ -260,7 +260,7 @@ function ComparativeBlock() {
         <span className="insight-label action">Key takeaway</span>
         <p>
           Neither India nor Kenya reached mass adoption through infrastructure alone. India removed merchant fees on UPI <Src id="R7" />
-          and built a feature phone channel <Src id="R8" />. Pakistan had not yet found its equivalent by FY25.
+          and built a feature phone channel <Src id="R8" />. Public sources show no Pakistani equivalent by FY25.
         </p>
       </div>
     </section>
@@ -271,8 +271,8 @@ function RecsBlock() {
   const recs = [
     ['Eliminate merchant fees on small digital payments', 'SBP', "India's zero MDR on UPI and RuPay from January 2020", 'R7'],
     ['Build feature phone Raast access via USSD and IVR', 'SBP and banks', "India's UPI123Pay (2022)", 'R8'],
-    ['Pay agents for helping customers pay digitally', 'SBP and branchless banking providers', 'No verified precedent cited', null],
-    ['Set Urdu first design standards for payment apps', 'SBP', 'No verified precedent cited', null],
+    ['Pay agents for helping customers pay digitally', 'SBP and branchless banking providers', null, null],
+    ['Set Urdu first design standards for payment apps', 'SBP', null, null],
   ]
   return (
     <section className="block">
@@ -285,7 +285,7 @@ function RecsBlock() {
           <div className="rec-number">{i + 1}</div>
           <div className="rec-title">{t}</div>
           <div className="rec-meta"><span className="rec-tag implementer">{who}</span></div>
-          <div className="rec-description"><p><strong>Precedent:</strong> {prec} {src ? <Src id={src} /> : null}</p></div>
+          {prec && <div className="rec-description"><p><strong>Precedent:</strong> {prec} <Src id={src} /></p></div>}
         </div>
       ))}
     </section>
@@ -298,7 +298,7 @@ function SourcesBlock() {
       <div className="block-header"><div className="block-label">Sources</div><h2>Where Every Number Comes From</h2></div>
       <p style={{ fontSize: '13px' }}>
         Markers such as [1, p. 31] point to this list; pages are printed pages. FY25 figures are the revised FY25 columns of
-        the SBP's FY26 review. Figures marked "my calculation" show their inputs.
+        the SBP's FY26 review. Calculated figures show their inputs.
       </p>
       <ol style={{ paddingLeft: '20px' }}>
         {LIST.map((s) => (

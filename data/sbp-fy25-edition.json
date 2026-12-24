@@ -4,7 +4,7 @@
     "source": "State Bank of Pakistan, Annual Payment Systems Review FY 2025-26: revised FY25 columns and earlier years",
     "source_id": "R1",
     "fiscal_year_definition": "FY25 = July 2024 to June 2025",
-    "note": "Values are the FY25 (and earlier) figures as printed in the FY26 review, which revises some FY25 values. The original March 2026 dataset is kept unchanged in data/sbp-fy25.json."
+    "note": "Values are the FY25 (and earlier) figures as printed in the FY26 review, which revises some FY25 values. data/sbp-fy25.json holds the values as printed in the FY25 review."
   },
   "raast_timeseries": [
     { "period": "FY23", "total_volume_millions": 147.2, "total_value_pkr_trillions": 3.1, "page": 31 },

@@ -1,18 +1,14 @@
 # Methodology: Raast Adoption Gap Tracker
 
-Updated November 2026 with SBP FY26 data and new sources.
-
 ## Data sources
 
 ### Primary source
 **State Bank of Pakistan, Annual Payment Systems Review FY 2025-26 (provisional figures)** [1]
-- Listed on the SBP website as "Annual Payment Systems Review of FY26", 6 October 2026
 - URL: https://www.sbp.org.pk/assets/document/publications/Annual-Payment-Systems-Review-FY26.pdf
 - Coverage: July 2025 to June 2026 (FY26), with revised FY25 columns and earlier years in Annexure A
 - Pages used: 7, 8, 9, 10, 11, 15, 21, 24, 26, 31 (printed page numbers)
 
-FY25 comparisons are taken from the revised FY25 columns of the FY26 review, so both years
-use the same series.
+FY25 comparisons use SBP's revised FY25 columns in the FY26 review, so both years share one series.
 The FY26 review's POS device series includes Soft POS.
 
 ### Other sources
@@ -22,13 +18,9 @@ report [3]; the SBP circular that allocated the Raast QR subsidy [4]; Government
 decision [7]; the Reserve Bank of India release on UPI123Pay [8]; a press report on Safaricom's
 FY26 M-Pesa results [9]; the SBP release on Raast's launch [10]; a study of M-Pesa and its agent network in Kenya [11]; a Business Recorder report on continuing the Raast QR subsidy [12]; and four works of theory [13 to 16].
 
-## Extraction process
+## Adoption Gap Index
 
-- Text extracted with `pdftotext -layout` from the SBP PDF.
-- Every value checked by hand against the printed page recorded in `data/sbp-fy26.json`.
-- Extraction date: 17 November 2026.
-
-## Adoption Gap Index (author's calculation)
+Calculated from SBP figures. SBP does not publish this index.
 
 ### Formula
 Raast P2P payments in FY26 / Raast P2P IDs registered at end June 2026
@@ -37,9 +29,8 @@ Raast P2P payments in FY26 / Raast P2P IDs registered at end June 2026
 - Denominator: 49.2 million Raast P2P IDs (p. 11)
 - Result: 51.6 payments per ID per year, about 4.3 a month
 
-### Why this denominator
-The FY26 review prints the number of registered Raast P2P IDs. It is a closer match to the
-people who can use Raast than mobile banking users, the denominator used in the FY25 edition.
+### Denominator
+Registered Raast P2P IDs. The FY25 edition divides by mobile banking users.
 
 ### FY25 edition basis, for comparison
 Raast P2P payments / mobile banking users:
@@ -52,7 +43,7 @@ Raast P2P payments / mobile banking users:
 2. SBP does not publish active Raast users. The index averages across all registered IDs.
 3. No district level Raast data.
 4. User categories overlap.
-5. POS devices now include Soft POS, so FY25 and FY26 are not comparable with FY24.
+5. POS devices include Soft POS, so FY25 and FY26 are not comparable with FY24.
 6. Years differ across countries.
 7. Karandaaz survey figures come from the K-FIS 2024 narrative report. The 46% (women) and 82% (men) figures are cited as mobile phone ownership (p. 28); the report prints identical figures for smartphone ownership (p. 29).
 
@@ -61,15 +52,6 @@ Raast P2P payments / mobile banking users:
 - All monetary values in Pakistani rupees.
 - User counts are registered accounts or IDs, not unique people.
 - Growth rates are year on year unless stated.
-
-## Version log
-
-| Version | Date | Change |
-|---------|------|--------|
-| 1.0 | 2026-03-21 | Initial extraction from SBP FY25 Annual Review |
-| 2.2 | 2026-11-18 | FY25 edition restored at ?edition=fy25 with revised FY25 values; Progress from FY25 to FY26 view added |
-| 2.1 | 2026-11-17 | K-FIS 2024 narrative report cited directly; Raast QR subsidy dates and continuation added |
-| 2.0 | 2026-11-17 | Moved to SBP FY26 review; Findex 2025; new index denominator (Raast IDs); numbered sources on every figure |
 
 ## Sources
 

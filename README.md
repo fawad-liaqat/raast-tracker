@@ -5,7 +5,7 @@ rail and the people who actually use it.
 
 **Live demo**: [raast-tracker](https://fawad-liaqat.github.io/raast-tracker/)
 
-Last updated: November 2026 (data version 2.0, SBP FY26 provisional figures).
+Data: SBP FY26, provisional figures.
 
 ## The core question
 
@@ -28,14 +28,14 @@ most of those who are already pay digitally [2, p. 167].
 | Infrastructure growth | Raast volume and value, FY23 to FY26            | Dual axis line          |
 | Acceptance density    | ATMs, CDMs, POS devices, QR merchants, FY25, FY26 | Bar chart               |
 | Counter narrative     | Share of ATM transactions that are withdrawals  | Calculated share        |
-| Adoption gap index    | Raast P2P payments per registered Raast ID      | Calculated (author)     |
+| Adoption gap index    | Raast P2P payments per registered Raast ID      | Calculated              |
 
 ## Data
 
-- `data/sbp-fy26.json`: current dataset (version 2.0). Every value has a page reference.
-- `data/sbp-fy25.json`: the March 2026 dataset (version 1.0), kept unchanged for the record.
+- `data/sbp-fy26.json`: FY26 dataset. Every value has a page reference.
+- `data/sbp-fy25.json`: values as printed in the SBP FY25 review.
 
-See [METHODOLOGY.md](./METHODOLOGY.md) for formulas, corrections and limitations.
+See [METHODOLOGY.md](./METHODOLOGY.md) for formulas and limitations.
 
 ## Sources
 
@@ -59,7 +59,7 @@ React (Vite) and Recharts. Deployed on GitHub Pages.
 
 ## Author
 
-Fawad Liaqat. Feedback and other readings of the data are welcome.
+Fawad Liaqat
 
 ## License
 

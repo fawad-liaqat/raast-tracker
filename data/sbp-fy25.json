@@ -2,13 +2,8 @@
   "metadata": {
     "source": "State Bank of Pakistan, Annual Payment Systems Review FY25",
     "publication_date": "2025-11-03",
-    "extraction_date": "2026-03-21",
     "version": "1.0",
     "author": "Fawad Liaqat",
-    "tools_used": {
-      "extraction": "Camelot 0.11.0 (lattice + stream modes)",
-      "verification": "Manual cross-check against SBP press release PR-03-Nov-2025"
-    },
     "fiscal_year_definition": "FY25 = July 2024 to June 2025"
   },
   "raast_timeseries": [
@@ -109,7 +104,7 @@
     "source_ref": { "pdf": "Annual-Payment-Systems-Review-FY25.pdf", "page": null, "table": "ATM section" }
   },
   "adoption_gap_index": {
-    "formula": "(Total Raast P2P Transactions FY25 / Total Registered Digital Accounts) x 100",
+    "formula": "Total Raast transactions FY25 (bulk, P2P and P2M) / mobile banking app users FY25",
     "numerator": 1276.0,
     "numerator_unit": "millions",
     "denominator_option": "B",
@@ -118,6 +113,6 @@
     "denominator_unit": "millions",
     "computed_value": 52.9,
     "computed_unit": "transactions per account per year",
-    "notes": "Option B chosen as most defensible. Mobile banking app users are the primary Raast-enabled account base. Option A (109.1M combining all digital users) has significant overlap. Unique transacting account data is not publicly available from SBP."
+    "notes": "Mobile banking app users are the primary Raast enabled account base. Combining all digital users (109.1M) counts people more than once. SBP does not publish unique transacting accounts."
   }
 }

@@ -59,8 +59,8 @@ function DensityComparison({ data }) {
       </div>
 
       <div style={{ fontSize: '11px', color: 'var(--gray-annotation)', marginTop: '6px' }}>
-        End of June each year. FY25 values are the revised figures printed in the FY26 review; POS devices now
-        include Soft POS, so they are not comparable with earlier years. Source: SBP Table A-1 <Src id="R1" p="24" />
+        End of June each year. FY25 values are SBP's revised figures. POS devices include Soft POS, so they are not
+        comparable with earlier years. Source: SBP Table A-1 <Src id="R1" p="24" />
       </div>
 
       <div className="insight-box">
@@ -77,15 +77,15 @@ function DensityComparison({ data }) {
         <span className="insight-label comparison">Why deployment alone is not enough</span>
         <p>
           Terminal counts measure <strong>supply</strong>. The State Bank reports 297 million QR and till payments
-          in FY26 against 3.8 million QR merchants <Src id="R1" p="10" />. That is about 77 payments per merchant
-          per year, or one and a half a week (my calculation). Many merchants joined partway through the year,
+          in FY26 against 3.8 million QR merchants <Src id="R1" p="10" />. That works out at about 77 payments per merchant
+          per year, or one and a half a week. Many merchants joined partway through the year,
           so active merchants will have a higher rate. Still, a QR sticker on the wall does not mean a QR
           payment at the counter.
         </p>
         <p>
           Agents still do a lot of cash work. Of the PKR 3.7 trillion that passed through branchless banking
           agents in FY26 <Src id="R1" p="26" />, about PKR 1.0 trillion was cash deposits and withdrawals
-          (PKR 584 billion and PKR 413 billion) <Src id="R1" p="11" />. That is roughly a quarter (my calculation).
+          (PKR 584 billion and PKR 413 billion) <Src id="R1" p="11" />. That is roughly a quarter.
           The rest was bill payments, transfers and cash collection. Agents are a bridge between cash and accounts.
         </p>
       </div>

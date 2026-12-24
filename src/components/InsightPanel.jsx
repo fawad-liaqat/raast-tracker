@@ -10,8 +10,7 @@ function InsightPanel() {
       </div>
 
       <p style={{ fontSize: '14px', color: 'var(--gray-dark)', marginBottom: '24px', lineHeight: '1.7' }}>
-        The FY25 edition framed the gap as a behaviour problem among users. The newer evidence points
-        somewhere else first. Only 27% of Pakistani adults have an account, and 25% made or received
+        Access comes first. Only 27% of Pakistani adults have an account, and 25% made or received
         a digital payment <Src id="R2" p="298" />. Findex notes that about 90% of Pakistani account owners
         use digital payments, though on a small base <Src id="R2" p="167" />. So the first barrier is getting
         people onto the rail at all. Trust, incentives and design then decide how much they use it.
@@ -31,8 +30,8 @@ function InsightPanel() {
         </div>
         <div className="layer-evidence">
           <strong>Why the two numbers differ:</strong> Findex (27%) and the Karandaaz survey (35%) use different
-          samples and definitions. I use Findex for comparisons with other countries and quote the Karandaaz
-          figure for Pakistan detail.
+          samples and definitions. Comparisons with other countries here use Findex; detail on Pakistan uses
+          Karandaaz.
         </div>
         <div className="layer-evidence">
           <strong>Phones:</strong> 40% of Pakistani women without a phone name family disapproval as a reason;
@@ -56,7 +55,7 @@ function InsightPanel() {
         <div className="layer-comparison">
           <strong>Comparative (hypothesis):</strong> Kenya's M-Pesa grew through local agents whom users already
           knew. Pakistan has 837,244 branchless banking agents <Src id="R1" p="24" />, but Raast itself is reached
-          through apps. Whether agents could act as the trusted bridge to Raast is a question, not a finding.
+          through apps. Whether agents could act as the trusted bridge to Raast is an open question.
         </div>
       </div>
 
@@ -67,10 +66,10 @@ function InsightPanel() {
           <div className="layer-title">Incentives for merchants and users</div>
         </div>
         <div className="layer-evidence">
-          <strong>Evidence:</strong> Among people who already bank, 97.6% of ATM transactions are cash withdrawals
-          (my calculation) <Src id="R1" p="26" />. Merchant payments are 6.6% of Raast volume (my calculation) <Src id="R1" p="31" />.
+          <strong>Evidence:</strong> Among people who already bank, 97.6% of ATM transactions are cash withdrawals,
+          calculated from <Src id="R1" p="26" />. Merchant payments are 6.6% of Raast volume, calculated from <Src id="R1" p="31" />.
           When incentives changed, merchants signed up: QR merchants more than tripled within a year under the
-          Cashless Pakistan subsidy <Src id="R1" p="7" />. The subsidy, 0.5% of value or PKR 100 per payment, whichever is lower, ran from 1 September 2025 to 30 June 2026 <Src id="R4" />. On 13 November 2026 the government said it would continue subsidising merchant fees on Raast QR payments; the terms were not published <Src id="R12" />.
+          Cashless Pakistan subsidy <Src id="R1" p="7" />. The subsidy was 0.5% of value or PKR 100 per payment, whichever is lower <Src id="R4" />.
         </div>
         <div className="layer-comparison">
           <strong>Comparative:</strong> India removed the merchant discount rate on UPI and RuPay payments from
@@ -95,7 +94,7 @@ function InsightPanel() {
         </div>
         <div className="layer-evidence">
           <strong>Mechanism (hypothesis):</strong> Raast is reached through bank and wallet apps. People with a basic
-          phone, low literacy or limited English face more steps. I have not measured this directly.
+          phone, low literacy or limited English are likely to face more steps.
         </div>
         <div className="layer-comparison">
           <strong>Comparative:</strong> India's central bank launched UPI123Pay in 2022 so that feature phone users

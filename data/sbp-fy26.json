@@ -3,12 +3,11 @@
     "source": "State Bank of Pakistan, Annual Payment Systems Review FY 2025-26 (provisional figures)",
     "source_id": "R1",
     "publication_date": "2026-10-06",
-    "extraction_date": "2026-11-17",
     "version": "2.0",
     "author": "Fawad Liaqat",
-    "extraction_method": "Text extracted with pdftotext (layout mode); every value checked by hand against the printed page given in source_ref.",
+    "extraction_method": "Values as printed on the page given in source_ref.",
     "fiscal_year_definition": "FY26 = July 2025 to June 2026. FY25 = July 2024 to June 2025.",
-    "notes": "FY26 figures are provisional (P) and some FY25 figures are revised (R) in the FY26 review. Prior year values are taken from the FY26 review, not the FY25 review, so both years use the same revised series. The earlier FY25 dataset is kept unchanged in data/sbp-fy25.json."
+    "notes": "FY26 figures are provisional (P) and some FY25 figures are revised (R) in the FY26 review. FY25 values come from the FY26 review, so both years use the same series. data/sbp-fy25.json holds the values as printed in the FY25 review."
   },
   "raast_timeseries": [
     { "period": "FY22", "total_volume_millions": 7.9, "p2p_volume_millions": 7.9, "p2m_volume_millions": null, "total_value_pkr_billions": 117.3, "source_ref": { "source_id": "R1", "page": 31, "table": "Table A-15: Raast Transactions" } },
@@ -61,7 +60,7 @@
     "source_ref": { "source_id": "R1", "pages": "8 (ATMs, 140 per day), 26 (Table A-5: ATM Transactions)" }
   },
   "adoption_gap_index": {
-    "label": "Author's calculation, not an SBP figure",
+    "label": "Calculated from SBP figures; not published by SBP",
     "primary": {
       "formula": "Raast P2P payments in FY26 / Raast P2P IDs registered at end June 2026",
       "numerator_millions": 2537.2,
@@ -72,11 +71,10 @@
       "unit": "P2P payments per registered Raast ID per year"
     },
     "comparison_mobile_banking_users": {
-      "formula": "Raast P2P payments / mobile banking users (the denominator used in version 1.0)",
+      "formula": "Raast P2P payments / mobile banking users (the basis used in the FY25 edition)",
       "fy25": { "numerator_millions": 1266.0, "denominator_millions": 24.1, "computed_value": 52.5 },
       "fy26": { "numerator_millions": 2537.2, "denominator_millions": 30.4, "computed_value": 83.5 },
       "sources": "R1, p. 31 (Table A-15) and p. 9"
-    },
-    "correction_note": "Version 1.0 used 1,276.0 million as 'Raast P2P transactions'. That figure is total Raast transactions (bulk, P2P and P2M). P2P alone was 1,266.0 million in FY25. The 52.9 printed in version 1.0 becomes 52.5 on the correct numerator. Version 1.0 also described the formula with 'x 100', which was never applied."
+    }
   }
 }

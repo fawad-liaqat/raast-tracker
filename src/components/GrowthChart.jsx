@@ -77,13 +77,13 @@ function GrowthChart({ data, retail }) {
           Raast moved {last.total_volume_millions.toLocaleString()} million transactions worth
           PKR {(last.total_value_pkr_billions / 1000).toFixed(1)} trillion in FY26, against
           {' '}{prev.total_volume_millions.toLocaleString()} million in FY25 <Src id="R1" p="31" />.
-          That is {yoy}x in one year and {volMultiple}x since FY23 (my calculation from the same table).
+          That is {yoy}x in one year and {volMultiple}x since FY23, calculated from the same table.
           Across all channels, retail payments reached 14.3 billion transactions worth PKR 673 trillion,
           and mobile phone channels carried 11.1 billion of them, up 79% <Src id="R1" p="7" />.
         </p>
         <p>
           Merchants are the thin part. Person to merchant payments on Raast rose from 4.9 million to
-          182.5 million, but that is still {p2mShare}% of Raast volume (my calculation) <Src id="R1" p="31" />.
+          182.5 million, but that is still {p2mShare}% of Raast volume, calculated from <Src id="R1" p="31" />.
         </p>
       </div>
 
@@ -94,7 +94,7 @@ function GrowthChart({ data, retail }) {
           up from {retail.digital_share_by_volume_pct.fy25}% in FY25. By value the digital share was
           {' '}{retail.digital_share_by_value_pct.fy26}%, up from {retail.digital_share_by_value_pct.fy25}% <Src id="R1" p="7" />.
           About PKR 415.7 trillion of PKR 672.7 trillion, roughly 62%, still moved over the counter at
-          bank branches and agents (my calculation) <Src id="R1" p="9" />. Small, frequent payments
+          bank branches and agents, calculated from <Src id="R1" p="9" />. Small, frequent payments
           went digital first. Large payments mostly have not.
         </p>
       </div>

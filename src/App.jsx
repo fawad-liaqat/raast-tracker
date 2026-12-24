@@ -38,7 +38,7 @@ function App() {
           </div>
         </div>
         <p style={{ fontSize: '12px', color: 'var(--gray-annotation)', marginTop: '12px' }}>
-          Updated November 2026 with SBP FY26 data and new sources. Pakistan payment data: FY26 (July 2025 to June 2026),
+          Pakistan payment data: FY26 (July 2025 to June 2026),
           provisional. Account ownership: Findex 2025, survey year 2024.{' '}
           <a href="#progress">Progress from FY25 to FY26</a> | <a href="?edition=fy25">FY25 edition (March 2026)</a>
         </p>
@@ -78,7 +78,7 @@ function App() {
       <MethodologyNote metadata={data.metadata} />
 
       <div className="footer-credit">
-        Fawad Liaqat | BS Financial Technology, FAST NUCES Islamabad | Last updated: November 2026
+        Fawad Liaqat | BS Financial Technology, FAST NUCES Islamabad | November 2026
       </div>
     </div>
   )

@@ -33,7 +33,7 @@ function AdoptionGapIndex({ data, userAdoption }) {
   return (
     <section className="block">
       <div className="block-header">
-        <div className="block-label">Block D: Adoption Gap Index (my calculation)</div>
+        <div className="block-label">Block D: Adoption Gap Index</div>
         <h2>How Often a Registered Raast User Pays</h2>
       </div>
 
@@ -46,7 +46,7 @@ function AdoptionGapIndex({ data, userAdoption }) {
         </div>
         <p style={{ fontSize: "13px", color: "var(--gray-annotation)", marginTop: "12px" }}>
           payments per ID per year (about {(primary.computed_value / 12).toFixed(1)} a month).
-          This is my calculation, not an SBP figure.
+          Calculated from the two SBP figures below; SBP does not publish this index.
         </p>
       </div>
 
@@ -79,12 +79,10 @@ function AdoptionGapIndex({ data, userAdoption }) {
       </div>
 
       <div className="insight-box">
-        <span className="insight-label analysis">Why this denominator</span>
+        <span className="insight-label analysis">The denominator</span>
         <p>
-          The FY26 review prints the number of registered Raast P2P IDs (49.2 million) <Src id="R1" p="11" />.
-          That is a closer match to the people who can use Raast than mobile banking users, the denominator
-          used in the FY25 edition. For comparison on that basis:
-          P2P payments per mobile banking user were {cmp.fy25.computed_value} in FY25 and {cmp.fy26.computed_value} in
+          The index divides by registered Raast P2P IDs (49.2 million) <Src id="R1" p="11" />. The FY25 edition divides by
+          mobile banking users. On that basis, P2P payments per mobile banking user were {cmp.fy25.computed_value} in FY25 and {cmp.fy26.computed_value} in
           FY26 ({cmp.fy25.numerator_millions.toLocaleString()}M / {cmp.fy25.denominator_millions}M and
           {" "}{cmp.fy26.numerator_millions.toLocaleString()}M / {cmp.fy26.denominator_millions}M) <Src id="R1" p="9" /> <Src id="R1" p="31" />.
         </p>
@@ -93,8 +91,8 @@ function AdoptionGapIndex({ data, userAdoption }) {
       <div className="insight-box warning">
         <span className="insight-label warning">What the average hides</span>
         <p>
-          About 52 payments a year sounds like one a week. But it is an average across every registered ID,
-          including people who registered once and never used it. SBP does not publish the number of active
+          About 52 payments a year sounds like one a week. But it is an average across every registered ID, used or
+          not. SBP does not publish the number of active
           Raast users, so the spread behind the average is unknown. A small active group could be driving
           most of the volume.
         </p>
@@ -121,8 +119,8 @@ function AdoptionGapIndex({ data, userAdoption }) {
         </tbody>
       </table>
       <div style={{ fontSize: "11px", color: "var(--gray-annotation)", marginTop: "6px" }}>
-        Registered users at end June; categories overlap, since one person can hold several. Growth is my
-        calculation. Source: SBP Payment Systems Snapshot <Src id="R1" p="9" />
+        Registered users at end June; categories overlap, since one person can hold several. Growth is
+        calculated from the two columns. Source: SBP Payment Systems Snapshot <Src id="R1" p="9" />
       </div>
     </section>
   );

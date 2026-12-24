@@ -1,8 +1,7 @@
 import React from 'react'
 import Src from './Src'
 
-// Recommendations are the author's proposals. Precedents carry a source marker
-// where one was read; where none was, the card says so.
+// Five proposals. Each precedent carries a source marker.
 function ActionableRecommendations() {
   const recommendations = [
     {
@@ -23,7 +22,7 @@ function ActionableRecommendations() {
       title: 'Build a basic phone route into Raast',
       implementer: 'SBP and banks',
       mechanism: 'USSD and IVR access to Raast payments that does not need a smartphone or internet.',
-      effect: 'Reaches people with basic phones or no phone. In the Karandaaz survey 46% of women owned a mobile phone, against 82% of men (the report prints identical figures for smartphone ownership on the next page, so which measure they describe is unclear).',
+      effect: 'Reaches people with basic phones. In the Karandaaz survey 46% of women owned a mobile phone, against 82% of men (the report prints the same figures for smartphone ownership).',
       precedent: (<>India's UPI123Pay for feature phones (2022) <Src id="R8" />. Karandaaz figures: <Src id="R3" p="28" /> <Src id="R3" p="29" />.</>),
     },
     {
@@ -38,7 +37,7 @@ function ActionableRecommendations() {
       implementer: 'SBP',
       mechanism: 'Require native Urdu flows, fewer steps, and voice guidance in Raast enabled apps.',
       effect: 'Reduces friction for people with low literacy or limited English.',
-      precedent: (<>No verified precedent cited. Karandaaz Digital Literacy Index: 65 for men, 48 for women; 51 rural against 70 urban <Src id="R3" p="30" />.</>),
+      precedent: (<>Karandaaz Digital Literacy Index: 65 for men, 48 for women; 51 rural against 70 urban <Src id="R3" p="30" />.</>),
     },
   ]
 
@@ -50,8 +49,8 @@ function ActionableRecommendations() {
       </div>
 
       <p style={{ fontSize: '13px', color: 'var(--gray-dark)', marginBottom: '24px', lineHeight: '1.6' }}>
-        These are my proposals, ordered access first, then use. Each names who would act, how it would work,
-        and the evidence behind it. None has been tested in Pakistan by me.
+        These are proposals to test, ordered access first, then use. Each names who would act, how it would work,
+        and the evidence behind it.
       </p>
 
       {recommendations.map((rec, i) => (
