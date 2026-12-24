@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
     <script>
     /* Theme, shared with the portfolio site (fawad-liaqat.netlify.app).
        Order: ?theme=light|dark in the address (stored, then removed from the
@@ -18,11 +19,15 @@
     d.setAttribute("data-theme",t);
     function cur(){return d.getAttribute("data-theme")==="light"?"light":"dark"}
     function label(){var n=cur()==="dark"?"light":"dark";var b=document.querySelectorAll("[data-theme-toggle]");for(var i=0;i<b.length;i++){b[i].hidden=false;b[i].setAttribute("aria-label","Switch to "+n+" mode");b[i].title="Switch to "+n+" mode"}}
-    function set(n){d.setAttribute("data-theme",n);try{localStorage.setItem(k,n)}catch(e){}label();try{d.dispatchEvent(new CustomEvent("themechange"))}catch(e){}}
+    function show(n){d.setAttribute("data-theme",n);label();try{d.dispatchEvent(new CustomEvent("themechange"))}catch(e){}}
+    function set(n){try{localStorage.setItem(k,n)}catch(e){}show(n)}
+    function sync(){try{var s=localStorage.getItem(k);if(ok(s)&&s!==cur())show(s)}catch(e){}}
     function tag(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;try{var l=new URL(a.href,location.href);if(H.indexOf(l.hostname)<0)return;if(l.origin===location.origin&&l.pathname===location.pathname&&l.search===location.search)return;l.searchParams.set("theme",cur());a.href=l.toString()}catch(e){}}
     ["pointerdown","click","auxclick","keydown","contextmenu"].forEach(function(n){document.addEventListener(n,tag,true)});
     document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("[data-theme-toggle]"):null;if(b)set(cur()==="dark"?"light":"dark")});
     window.flTheme={get:cur,set:set,label:label};
+    /* Pages brought back whole by Back or Forward, and other open tabs, pick up the latest choice. */
+    window.addEventListener("pageshow",function(e){if(e.persisted)sync()});window.addEventListener("storage",function(e){if(e.key===k)sync()});
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",label);else label();
     })();
     </script>
@@ -37,8 +42,8 @@
     <meta name="twitter:image" content="https://fawad-liaqat.github.io/raast-tracker/og-image.png" />
     <meta property="og:type" content="website" />
     <title>Raast Adoption Gap Tracker</title>
-    <script type="module" crossorigin src="/raast-tracker/assets/index-D-GL_3d2.js"></script>
-    <link rel="stylesheet" crossorigin href="/raast-tracker/assets/index-D39BaG1C.css">
+    <script type="module" crossorigin src="/raast-tracker/assets/index-CexY26B-.js"></script>
+    <link rel="stylesheet" crossorigin href="/raast-tracker/assets/index-gtHYVsQV.css">
   </head>
   <body>
     <div id="root"></div>
