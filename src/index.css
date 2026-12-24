@@ -673,5 +673,8 @@ body {
 .theme-toggle:focus-visible { outline: 2px solid var(--tt-accent); outline-offset: 3px; }
 .theme-toggle svg { width: 18px; height: 18px; }
 :root[data-theme="dark"] .ti-moon, :root[data-theme="light"] .ti-sun { display: none; }
-:root[data-theme="dark"] { --tt-line: rgba(151,173,214,0.32); --tt-fg: #eef3fa; --tt-accent: #4fe3c1; color-scheme: dark; }
-:root[data-theme="light"] { --tt-line: rgba(15,27,45,0.26); --tt-fg: #0f1b2d; --tt-accent: #0a705e; color-scheme: light; }
+/* "only" keeps a browser's own dark mode from recolouring either theme. The first
+   value on each line is for browsers that do not know "only". */
+:root { color-scheme: light; color-scheme: only light; }
+:root[data-theme="dark"] { --tt-line: rgba(151,173,214,0.32); --tt-fg: #eef3fa; --tt-accent: #4fe3c1; color-scheme: dark; color-scheme: only dark; }
+:root[data-theme="light"] { --tt-line: rgba(15,27,45,0.26); --tt-fg: #0f1b2d; --tt-accent: #0a705e; color-scheme: light; color-scheme: only light; }
